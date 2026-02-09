@@ -1,0 +1,67 @@
+[alias]
+    # Básicos
+    a = add .
+    aa = add --all
+    s = status
+    br = branch
+    co = checkout
+    cob = checkout -b
+
+    who = !git config user.name && git config user.email
+
+    # Commits
+    c = commit -m
+    ca = commit --amend
+    cam = commit --amend -m
+    cm = commit -m
+    cz = commit
+
+    # Push / Pull
+    po = push -u origin
+    pu = pull
+    pum = pull origin main
+    pud = pull origin dev
+    pom = push origin main
+    pod = push origin dev
+
+    # Log (legible y útil)
+    lg = log --oneline --graph --decorate --all
+    lga = log --oneline --graph --decorate
+    last = log -1 HEAD
+
+    # Diff
+    d = diff
+    dc = diff --cached
+
+    # Reset / Restore
+    r = reset
+    rh = reset --hard
+    rs = restore
+    rsc = restore --staged
+
+    # Stash
+    ss = stash
+    ssp = stash pop
+    ssl = stash list
+
+    # Rebase
+    rb = rebase
+    rbi = rebase -i
+
+    # Fetch / Clean
+    f = fetch
+    cl = clean -fd
+
+    # Tags
+    t = tag
+    tl = tag -l
+
+    # Utilidades
+    unstage = reset HEAD --
+    who = shortlog -sne
+
+[push]
+	autoSetupRemote = true
+[user]
+	name = OscarZarcoG
+	email = danielzargon@gmail.com
